@@ -7,7 +7,7 @@ const PLAN_DATA = {
     "period": "3 conteúdos · pacote avulso",
     "description": "1 vídeo vertical + 1 post estático + 1 carrossel de até 5 páginas. Identidade visual e legenda sugerida para cada conteúdo.",
     "timing": "Prazo máximo: 48 horas corridas após o pagamento, respeitando o recebimento dos materiais necessários.",
-    "url": "https://mpago.la/2f2uZwr"
+    "url": "https://mpago.la/2LRDyXC"
   },
   "presenca": {
     "name": "Presença",
@@ -66,7 +66,7 @@ function renderSummary(planKey) {
     '<div class="plan"><div><div class="plan-name">',p.name,'</div><div class="plan-period">',p.period,'</div></div><div class="price">',p.price,'</div></div>',
     '<div class="section-title">O que você recebe</div>',
     '<div class="bodycopy"><p>',p.description,'</p><p>',p.timing,'</p><p>',revision,'</p><p>',exclusion,'</p></div>',
-    '<a class="buy" href="',p.url,'" rel="noopener noreferrer">Assinar ↗ <span class="mp">com<br>Mercado Pago</span></a>',
+    '<a class="buy" href="',p.url,'" rel="noopener noreferrer">',planKey === "piloto" ? "Contratar" : "Assinar",' ↗ <span class="mp">com<br>Mercado Pago</span></a>',
     '<p class="disclaimer">Você será direcionado ao Mercado Pago, plataforma de pagamentos do grupo Mercado Livre. Seus dados de pagamento são informados diretamente no ambiente do Mercado Pago.</p>',
     '</main></body></html>'
   ].join("");
